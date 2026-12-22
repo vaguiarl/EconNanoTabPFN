@@ -1,0 +1,60 @@
+{
+  "arm": "ces",
+  "seed": 42,
+  "steps": 750,
+  "seconds": 43.7906222906895,
+  "device": "cpu",
+  "threads": 4,
+  "num_params": 85538,
+  "batch": 32,
+  "rows": 50,
+  "trace": [
+    {
+      "step": 75,
+      "loss": 0.4587050974369049
+    },
+    {
+      "step": 150,
+      "loss": 0.1327187716960907
+    },
+    {
+      "step": 225,
+      "loss": 0.14312702417373657
+    },
+    {
+      "step": 300,
+      "loss": 0.1267615258693695
+    },
+    {
+      "step": 375,
+      "loss": 0.15359708666801453
+    },
+    {
+      "step": 450,
+      "loss": 0.11849603801965714
+    },
+    {
+      "step": 525,
+      "loss": 0.10087414085865021
+    },
+    {
+      "step": 600,
+      "loss": 0.182927668094635
+    },
+    {
+      "step": 675,
+      "loss": 0.11019612848758698
+    },
+    {
+      "step": 750,
+      "loss": 0.15223366022109985
+    }
+  ],
+  "machine": "arm64",
+  "torch": "2.10.0",
+  "init_sha256": "52995f3fd067fd4cd102d3bc4c2403864c97e47dbab1ba7d1e6c8a1d6f401bf9",
+  "split_sha256": "d4371f1d4f1a36373e270a3fd8a1ef28a6fbc689ee976c922babd9cfc60febbd",
+  "model_sha256": "9c242d01281f68bc718774dcecfbdbb6a7e90e1f8c47d22f86512826e4c19fc3",
+  "train_sha256": "99c7b43762df3e2154fa4b975ac798c76a99f6306b3c5c59aebdf87811b1cf6f",
+  "weights_sha256": "190d7e0419921dd5cb97f875627261cc3dbdb10f582a19870b26b7b973d3d8c3"
+}
